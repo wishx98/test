@@ -1,0 +1,18 @@
+{
+  "name": "maas_service_bind",
+  "description": "Bind MaaS service",
+  "tags": [
+    "core-network",
+    "maas"
+  ],
+  "triggers": [
+    "maas"
+  ],
+  "tools_needed": [
+    "python"
+  ],
+  "risk_level": "low",
+  "input_schema": "input.json",
+  "output_schema": "output.json",
+  "entrypoint": "bind.py"
+}

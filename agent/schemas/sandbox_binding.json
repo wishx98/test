@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SandboxBinding",
+  "type": "object",
+  "required": ["sandbox_id", "chosen_resource", "chosen_service", "service_endpoints", "mcp_control_endpoint", "credential_ref", "ttl_expiry", "budget_guardrails", "policy_version"],
+  "properties": {
+    "sandbox_id": {"type": "string"},
+    "chosen_resource": {"type": "object"},
+    "chosen_service": {"type": "object"},
+    "service_endpoints": {"type": "array", "items": {"type": "string"}},
+    "mcp_control_endpoint": {"type": "string"},
+    "credential_ref": {"type": "string"},
+    "ttl_expiry": {"type": "string"},
+    "budget_guardrails": {"type": "object"},
+    "policy_version": {"type": "string"}
+  }
+}

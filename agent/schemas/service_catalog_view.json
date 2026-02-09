@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ServiceCatalogView",
+  "type": "object",
+  "required": ["services"],
+  "properties": {
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["service_id", "name", "service_type", "version", "docker_image", "sla", "policies", "dependencies", "capability_tags", "hard_constraints", "soft_preferences", "required_inputs", "outputs", "endpoints"],
+        "properties": {
+          "service_id": {"type": "string"},
+          "name": {"type": "string"},
+          "service_type": {"type": "string"},
+          "version": {"type": "string"},
+          "docker_image": {"type": "string"},
+          "sla": {"type": "object"},
+          "policies": {"type": "object"},
+          "dependencies": {"type": "array", "items": {"type": "string"}},
+          "capability_tags": {"type": "array", "items": {"type": "string"}},
+          "hard_constraints": {"type": "object"},
+          "soft_preferences": {"type": "object"},
+          "required_inputs": {"type": "array", "items": {"type": "string"}},
+          "outputs": {"type": "array", "items": {"type": "string"}},
+          "endpoints": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

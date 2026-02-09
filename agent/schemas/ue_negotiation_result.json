@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UENegotiationResult",
+  "type": "object",
+  "required": ["accepted", "rationale", "final_policy_version"],
+  "properties": {
+    "accepted": {"type": "boolean"},
+    "rationale": {"type": "string"},
+    "counter_proposal": {"type": "object"},
+    "final_policy_version": {"type": "string"}
+  }
+}

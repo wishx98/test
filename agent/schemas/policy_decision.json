@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PolicyDecision",
+  "type": "object",
+  "required": ["allowed", "needs_user_input", "needs_approval", "defaults_applied", "egress_policy", "inbound_ports"],
+  "properties": {
+    "allowed": {"type": "boolean"},
+    "needs_user_input": {"type": "array", "items": {"type": "string"}},
+    "needs_approval": {"type": "boolean"},
+    "defaults_applied": {"type": "object"},
+    "egress_policy": {"type": "string"},
+    "inbound_ports": {"type": "array", "items": {"type": "integer"}}
+  }
+}

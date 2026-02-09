@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SessionPolicyState",
+  "type": "object",
+  "required": ["session_id", "user_id", "governance_window", "budgets", "current_policy_version", "current_qos_profile", "allowed_actions", "last_negotiation_result"],
+  "properties": {
+    "session_id": {"type": "string"},
+    "user_id": {"type": "string"},
+    "governance_window": {"type": "object", "required": ["start", "end"], "properties": {"start": {"type": "string"}, "end": {"type": "string"}}},
+    "budgets": {"type": "object", "required": ["latency_ms", "cost_rate"], "properties": {"latency_ms": {"type": "number"}, "cost_rate": {"type": "number"}}},
+    "current_policy_version": {"type": "string"},
+    "current_qos_profile": {"type": "string"},
+    "allowed_actions": {"type": "array", "items": {"type": "string"}},
+    "last_negotiation_result": {"type": "string"}
+  }
+}
