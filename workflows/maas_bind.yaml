@@ -1,0 +1,8 @@
+name: maas_bind
+flow:
+  - pcf_get_sla
+  - catalog_query_services
+  - intent_parse
+  - policy_apply_session
+  - maas_service_select
+  - maas_service_bind

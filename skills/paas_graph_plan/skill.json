@@ -1,0 +1,18 @@
+{
+  "name": "paas_graph_plan",
+  "description": "Plan PaaS DAG",
+  "tags": [
+    "core-network",
+    "paas"
+  ],
+  "triggers": [
+    "paas"
+  ],
+  "tools_needed": [
+    "python"
+  ],
+  "risk_level": "low",
+  "input_schema": "input.json",
+  "output_schema": "output.json",
+  "entrypoint": "plan.py"
+}

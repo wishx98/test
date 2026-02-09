@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ComputeIntent",
+  "type": "object",
+  "required": ["mode", "use_case"],
+  "properties": {
+    "mode": {"type": "string", "enum": ["iaas", "paas", "maas"]},
+    "use_case": {"type": "string"},
+    "modalities": {"type": "array", "items": {"type": "string"}},
+    "constraints": {"type": "object"},
+    "ttl_minutes": {"type": "integer", "minimum": 1},
+    "budget_usd": {"type": "number", "minimum": 0},
+    "privacy_level": {"type": "string"},
+    "latency_target_ms": {"type": "number", "minimum": 0},
+    "region_preference": {"type": "string"},
+    "near_node_preference": {"type": "string"},
+    "pipeline_description": {"type": "string"}
+  }
+}

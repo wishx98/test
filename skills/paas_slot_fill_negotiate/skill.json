@@ -1,0 +1,18 @@
+{
+  "name": "paas_slot_fill_negotiate",
+  "description": "PaaS placement negotiate",
+  "tags": [
+    "core-network",
+    "paas"
+  ],
+  "triggers": [
+    "paas"
+  ],
+  "tools_needed": [
+    "python"
+  ],
+  "risk_level": "low",
+  "input_schema": "input.json",
+  "output_schema": "output.json",
+  "entrypoint": "slot_fill.py"
+}

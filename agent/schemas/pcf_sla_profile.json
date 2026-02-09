@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PCFSLAProfile",
+  "type": "object",
+  "required": ["qos_profile_id", "latency_target_ms", "availability", "throughput_fps", "max_cost_rate", "privacy_level", "governance_window_seconds", "policy_version"],
+  "properties": {
+    "qos_profile_id": {"type": "string"},
+    "latency_target_ms": {"type": "number"},
+    "availability": {"type": "number"},
+    "throughput_fps": {"type": "number"},
+    "max_cost_rate": {"type": "number"},
+    "privacy_level": {"type": "string"},
+    "governance_window_seconds": {"type": "integer"},
+    "policy_version": {"type": "string"}
+  }
+}

@@ -1,0 +1,16 @@
+name: paas_pipeline
+flow:
+  - pcf_get_sla
+  - catalog_query_services
+  - intent_parse
+  - policy_apply_session
+  - paas_graph_plan
+  - paas_slot_fill_negotiate
+  - paas_placement_decide
+  - catalog_match_rank
+  - paas_graph_bind
+  - monitor_collect
+  - policy_update_generate
+  - ue_negotiate
+  - policy_update_apply
+  - paas_placement_update

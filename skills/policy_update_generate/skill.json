@@ -1,0 +1,18 @@
+{
+  "name": "policy_update_generate",
+  "description": "Generate policy update",
+  "tags": [
+    "core-network",
+    "policy"
+  ],
+  "triggers": [
+    "policy"
+  ],
+  "tools_needed": [
+    "python"
+  ],
+  "risk_level": "low",
+  "input_schema": "input.json",
+  "output_schema": "output.json",
+  "entrypoint": "generate.py"
+}

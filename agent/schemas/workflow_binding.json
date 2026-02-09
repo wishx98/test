@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WorkflowBinding",
+  "type": "object",
+  "required": ["dag", "placements", "step_endpoints", "tracking_id", "budgets", "policy_version"],
+  "properties": {
+    "dag": {"type": "object"},
+    "placements": {"type": "object"},
+    "step_endpoints": {"type": "object"},
+    "tracking_id": {"type": "string"},
+    "budgets": {"type": "object"},
+    "policy_version": {"type": "string"}
+  }
+}
